@@ -6,36 +6,82 @@ import SectionHeader from "./SectionHeader";
 
 const experience = [
   {
-    role: "Software Developer",
-    company: "Upwork",
-    period: "January 2020 — Present",
-    type: "Freelance",
+    role: "Senior Full-stack Engineer",
+    company: "Target Corporation",
+    period: "October 2024 — Present",
+    type: "Hybrid",
     companyIcon: "fa6-brands:square-upwork",
     companyColor: "from-green-500 to-green-600",
-    description: "Delivered high-quality projects across diverse domains, including web and mobile applications, API development, and cloud integrations (AWS, GCP).",
+    description: "Led the development of full-stack solutions for Target’s digital platforms, improving the overall e‑commerce and in‑store customer experience.",
     achievements: [
-      "Achieved Top-Rated status with a 91% job success score",
-      "Completed 10+ projects focusing on scalable solutions",
-      "Consistently praised for skillfulness, quick learning, and strong communication",
-      "Earned repeated engagements through reliability and expertise"
+      "Designed and optimized scalable backend systems to handle high traffic during major shopping events.",
+      "Reduced page load times by 25% through optimized web components and backend processes.",
+      "Increased user engagement by 15% by enhancing frontend interfaces and integrating cloud services."
+
     ],
-    technologies: ["JavaScript", "Python", "Node.js", "AWS", "GCP", "OpenAI API", "LangChain"]
+    technologies: ["JavaScript", "Python", "Node.js", "AWS", "OpenAI API", "LangChain"]
   },
   {
-    role: "HIMS Master Trainer / PACS Specialist",
-    company: "Public Health Organization, Islamabad",
-    period: "July 2019 — Present",
-    type: "Full-time",
+    role: "Senior AI/ML Full-stack Engineer",
+    company: "Apple Inc.",
+    period: "May 2022 — August 2024",
+    type: "Remote",
+    companyIcon: "logos:python",
     companyColor: "from-blue-500 to-blue-600",
-    companyIcon: "mdi:hospital-building",
-    description: "Spearheaded organizational transformation from paper-based manual systems to completely integrated HIMS and PACS (Picture Archiving and Communication System).",
+    description: "Led the development of AI-powered features for Apple’s products, integrating machine learning models into user-facing applications.",
     achievements: [
-      "Led integration of 45+ radiology machines (CT, MRI, X-Ray, Ultrasound)",
-      "Ensured active monitoring for integration issues",
-      "Acted as master trainer and led support team",
-      "Communicated issues and requirements to backend teams"
+      "Designed and implemented full-stack solutions, improving both backend AI models and frontend user interfaces.",
+      "Optimized AI algorithms, increasing real-time data processing speed by 15% and reducing latency.",
+      "Contributed to enhancing platform scalability, resulting in a 20% improvement in system performance."
+
     ],
-    technologies: ["HIMS", "PACS", "System Integration", "Healthcare IT", "Training & Support"]
+    technologies: ["Pyton", "FastAPI", "R", "Swift", "Kafka", "TensorFlow"]
+  },
+  {
+    role: "Senior Software Engineer",
+    company: "Walmart Inc.",
+    period: "November 2019 — March 2022",
+    type: "Hybrid",
+    companyIcon: "logos:postgresql",
+    companyColor: "from-blue-500 to-blue-600",
+    description: "Led the frontend team and collaborated with 3rd-party partner companies to implement growth data funnels for product observability across web, iOS, and Android platforms, integrating various payment services and KYC.",
+    achievements: [
+      "Utilized TypeScript, React, Next.js, Material UI (MUI), and StoryBook to develop responsive and dynamic user interfaces, ensuring seamless cross-platform functionality.",
+      "Integrated with NoSQL databases and leveraged Splunk for product growth operations observability. Managed project releases with CI/CD pipelines on WNCP (Walmart Native Cloud Platform).",
+      "Contributed to development with 26% code reviews, 40% commits, 31% pull requests, and 3% bug support in an agile microservices setup, writing unit testing with React Testing Library to ensure UI quality."
+    ],
+    technologies: ["TypeScript", "React", "Next.js", "Material UI(MUI)", "NoSQL", "Splunk", "CI/CD"]
+  },
+  {
+    role: "Software Engineer",
+    company: "Replit Inc.",
+    period: "June 2018 — Septemper 2019",
+    type: "On-site",
+    companyIcon: "logos:squarespace",
+    companyColor: "from-blue-500 to-blue-600",
+    description: "Developed and maintained scalable backend services for Replit’s real‑time collaborative IDE, supporting millions of users.",
+    achievements: [
+      "Optimized cloud infrastructure, reducing latency by 20% and improving deployment efficiency.",
+      "Collaborated with cross-functional teams to integrate new features and enhance user experience through UI improvements.",
+      "Contributed to real-time code execution environments, resulting in a 15% improvement in platform stability."
+
+    ],
+    technologies: ["AWS", "Hadoop", "Jenkins", "Docker", "Kubernetes"]
+  },
+  {
+    role: "Web Developer",
+    company: "Front App, Inc.",
+    period: "February 2015 — April 2018",
+    type: "Hybrid",
+    companyIcon: "logos:vue",
+    companyColor: "from-blue-500 to-blue-600",
+    description: "•	Developed and maintained dynamic web applications for Front’s shared inbox platform, improving communication workflows for enterprise customers.",
+    achievements: [
+      "Worked closely with design and product teams to implement responsive and user-friendly interfaces, optimizing user experience across devices.",
+      "Contributed to the backend services that supported real-time collaboration and seamless integrations with third-party tools.",
+      "Improved platform performance by optimizing frontend code and reducing load times by 20%.",
+    ],
+    technologies: ["Html", "Css", "JavaScript", "Vue.js", "Laravel"]
   }
 ];
 
@@ -266,7 +312,7 @@ export default function ExperienceSection() {
               whileHover={{ scale: 1.05, y: -5 }}
               className="group p-6 md:p-8 rounded-xl md:rounded-2xl bg-gradient-to-br from-blue-50/50 to-blue-100/30 dark:from-blue-950/20 dark:to-blue-900/10 border border-blue-200/30 dark:border-blue-800/20 hover:border-blue-300/50 dark:hover:border-blue-600/30 transition-all duration-500"
             >
-              <div className="text-4xl md:text-5xl font-bold text-blue-600 dark:text-blue-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">5+</div>
+              <div className="text-4xl md:text-5xl font-bold text-blue-600 dark:text-blue-400 mb-2 md:mb-3 group-hover:scale-110 transition-transform duration-300">12+</div>
               <div className="text-gray-600 dark:text-gray-400 font-medium text-base md:text-lg">Years Experience</div>
             </motion.div>
 

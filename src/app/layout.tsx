@@ -7,13 +7,13 @@ import "./globals.css";
 const inter = Space_Grotesk({ subsets: ["latin"], weight: ["500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: "Muhammad Ramazan - Full Stack Developer",
-  description: "Portfolio of Muhammad Ramazan, a passionate full-stack developer specializing in modern web technologies, React, Next.js, and innovative digital solutions.",
-  keywords: "Muhammad Ramazan, Full Stack Developer, React, Next.js, Web Development, Portfolio",
-  authors: [{ name: "Muhammad Ramazan" }],
+  title: "John Porter - Software Engineer",
+  description: "Portfolio of John Porter, a seasoned Senior Software Engineer with expertise in full-stack architecture, React, Next.js, and building scalable, high-performance digital solutions.",
+  keywords: "John Porter, Full-stack Developer, React, Next.js, Web Development, Portfolio",
+  authors: [{ name: "John Porter" }],
   openGraph: {
-    title: "Muhammad Ramazan - Full Stack Developer",
-    description: "Portfolio of Muhammad Ramazan, a passionate full-stack developer specializing in modern web technologies.",
+    title: "John Porter - Full-stack Developer",
+    description: "Portfolio of John Porter, a passionate full-stack developer specializing in modern web technologies.",
     type: "website",
   },
 };

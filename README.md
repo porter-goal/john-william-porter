@@ -1,4 +1,4 @@
-# 🚀 Muhammad Ramazan - Portfolio
+# 🚀 John Porter - Portfolio
 
 A stunning, modern portfolio website built with cutting-edge technologies and beautiful animations inspired by Aceternity UI design principles.
 
@@ -80,7 +80,7 @@ A stunning, modern portfolio website built with cutting-edge technologies and be
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/lightify97/portfolio.git
+   git clone https://github.com/porter-goal/john-william-porter.git
    cd portfolio
    ```
 
@@ -252,7 +252,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 👨‍💻 Author
 
-**Muhammad Ramazan**
+**John Porter**
 
 - Portfolio: [https://mramazan.dev](https://mramazan.dev)
 - GitHub: [@lightify97](https://github.com/lightify97)

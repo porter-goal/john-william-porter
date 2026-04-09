@@ -29,17 +29,17 @@ interface FeaturedTestimonialProps {
 
 const testimonials = [
   {
-    content: "Ramzan is great! He is very skillful and fast learner, just what you need in a developer.",
-    author: "Mohammed Swellam",
+    content: "Porter is great! He is very skillful and fast learner, just what you need in a developer.",
+    author: "Steve Jobs",
     role: "CEO",
-    company: "Geeky Air",
+    company: "Apple Inc.",
     rating: 5,
     project: "Events based Web App",
     avatar: "MS",
     featured: true
   },
   {
-    content: "Ramzan produced some really amazing work on the backend. He demonstrated his proficiency and efficiency by using Node.js and Javascript to successfully import a very large dataset into a MySQL database.",
+    content: "Porter produced some amazing work on the backend. He demonstrated his proficiency and efficiency by using Node.js and Javascript to successfully import a very large dataset into a MySQL database.",
     author: "Arnel Bisnar",
     role: "Product Manager",
     company: "Solid Lift Parts Inc",
@@ -48,10 +48,10 @@ const testimonials = [
     avatar: "AB"
   },
   {
-    content: "It's been great to work with him! Fast, active and hardworking! Ramzan architected checkersvip.com from ground up with great attention to detail and great design. He is a great team player and a great developer.",
+    content: "It's been great to work with him! Fast, active and hardworking! Porterarchitected checkersvip.com from ground up with great attention to detail and great design. He is a great team player and a great developer.",
     author: "Gilberto Cisneros",
-    role: "CEO",
-    company: "Checkersvip.com",
+    role: "CTO",
+    company: "Trustly Group AB",
     rating: 5,
     project: "JavaScript Applications",
     avatar: "MR"
@@ -62,7 +62,7 @@ const testimonials = [
     role: "Project Manger ",
     company: "Golem",
     rating: 5,
-    project: "Full Stack Development",
+    project: "Full-stack Development",
     avatar: "ED"
   },
 

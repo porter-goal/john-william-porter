@@ -9,10 +9,11 @@ export default function TypewriterRole() {
   const [isDeleting, setIsDeleting] = useState(false);
 
   const roles = [
-    "Full Stack Developer",
     "Software Engineer",
-    "Systems Designer",
-    "AI Enthusiast"
+    "Data Engineer",
+    "Full-stack Developer",
+    "AI Enthusiast",
+    "Systems Designer"
   ];
 
   // Typewriter effect
